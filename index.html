@@ -186,7 +186,7 @@ td {
 <body>
     <div class="sidebar">
         <p style="margin: 0; font-weight: bold; font-size: 18px; color: #bc412b;">
-   Python Software Engineer | Statistician | AI/Machine Learning Specialist
+   Python Software Engineer | Statistician
 </p>
 <p style="margin: 0;">Brussels, Belgium</p>
 <p style="margin: 0;">
@@ -334,19 +334,17 @@ td {
     
     <ul class="project-details">
       
-        <li>Support processes for trading wind and solar assets on the European electricity market, as well as manage contract lifecycle as a first line support for incidents and feature requests in a team of developers.</li>
+        <li>Develop feature and incident support for business processes to trade wind and solar assets on the European electricity market, as well as managing energy contract lifecycle for Engie clients.</li>
       
-        <li>Diagnose incidents using a combination of <strong>Kibana</strong>, <strong>Sentry</strong>, and full coverage of features by testing client workflows instead of unit testing and mocking objects.</li>
+        <li>Participate in off-hours guard duty to quicky diagnose and resolve critical production incidents using a combination of <strong>Kibana</strong> and <strong>Sentry</strong>.</li>
       
-        <li>Implement endpoints to integrate different services, modularizing legacy code to improve maintainability and reliability.</li>
+        <li>Fixed a long existing race condition by employing a Redis based lock.</li>
       
-        <li>Enhanced resilience of a scheduled <strong>celery</strong> task making an API call by incorporating retry mechanism. Extended our internal mock for testing celery task execution to support testing that tasks are appropriately retried by monkeypatching celery internals.</li>
+        <li>Replaced a legacy email notification system by simplification, modularization and rolled out the improved system using a staged roll-out with feature flags to minimize disruption of existing processes.</li>
       
-        <li>Led the migration of two codebases from <strong>SQLAlchemy</strong> v1 to v2. Updated the contributing guidelines to include preferred querying syntax by conferring with the development team.</li>
+        <li>Participated in and upheld a strong production-first engineering culture, where features and bug fixes are verified in production-like review environments, CI/CD using github actions, 100% test coverage on diffs, encouraging small and well tested changes to production</li>
       
-        <li>Setup a scheduled github actions based workflow for integration testing between two services, a database and message queue dependency.</li>
-      
-        <li>Increased reliability and modularity of CI/CD pipeline in github actions to prevent pull requests being merged into the main branch if they failed certain steps.</li>
+        <li>Employed factories and dependency injection patterns to better represent production complexities in tests and extended our internal celery mock for verifying background task execution and SQLAlchemy session listeners behaviour.</li>
       
     </ul>
   </div>
@@ -430,65 +428,6 @@ td {
   <div class="cv-entry">
     <h3 class="project-title">
       
-        Design and implement information retrieval methods using Natural language processing (NLP)
-      
-    </h3>
-    
-      <div class="table-without-border">
-        <div class="table-row">
-          
-            <div class="table-cell">
-              <p>Machine Learning Engineer, IT Supply Quality, GSK Belgium</p>
-            </div>
-          
-          
-            <div class="table-cell">
-              <p>Oct 2022‑Feb 2023</p>
-            </div>
-          
-        </div>
-      </div>
-    
-    <ul class="project-details">
-      
-        <li>Improved performance of information retrieval by 20% on unseen test data using a custom named entity recognition (NER) from <strong>Spacy</strong>.</li>
-      
-        <li>Performed POC’s on Azure DataBricks environment to improve model performance using rule-based techniques as well as <strong>NER</strong> and annotated data to train custom NER.</li>
-      
-        <li>Added text preprocessing features to the NLP pipeline such as <strong>Spacy</strong> tokenization, Part of speech (POS) tagging, better handling of non‑english emails, breaking emails into sentences, etc.</li>
-      
-    </ul>
-  </div>
-
-  <div class="cv-entry">
-    <h3 class="project-title">
-      
-        <a href="https://github.com/roumail/powerplant-coding-challenge" target="_blank">Unit Commitment Solver for Power Grid Optimization via FastAPI</a>
-      
-    </h3>
-    
-    <ul class="project-details">
-      
-        <li>Developed a REST API using <strong>FastAPI</strong> for optimizing energy distribution among powerplants based on load requirements and fuel costs.</li>
-      
-        <li>Implemented multiple algorithms to solve the <strong>unit-commitment problem</strong>, considering factors like fuel cost, powerplant efficiency, and environmental constraints.</li>
-      
-        <li>Utilized <strong>Pydantic</strong> for data validation and schema definition, ensuring data integrity and streamlined request handling.</li>
-      
-        <li>Packaged and containerized the application using <strong>Docker</strong>, with detailed documentation and a Dockerfile for easy deployment and scalability.</li>
-      
-        <li>Employed <strong>pytest</strong>, along with Python best practices such as typing and linting.</li>
-      
-        <li>Managed project dependencies using <strong>Poetry</strong>, facilitating efficient workflow and package management.</li>
-      
-        <li>Deployed the API service using <strong>Uvicorn</strong> and integrated a <strong>Swagger UI</strong> for interactive API documentation and testing</li>
-      
-    </ul>
-  </div>
-
-  <div class="cv-entry">
-    <h3 class="project-title">
-      
         Yield optimization for batch and continuous production processes using Machine Learning in Python
       
     </h3>
@@ -526,7 +465,7 @@ td {
   <div class="cv-entry">
     <h3 class="project-title">
       
-        Marketing Mix Optimization and Customer Segmentation modelling in EU5
+        Scientific influencer (KOLs) identification, ranking and profiling using network analytics and Neo4j
       
     </h3>
     
@@ -534,12 +473,12 @@ td {
         <div class="table-row">
           
             <div class="table-cell">
-              <p>AI/ML engineer, Lead Data Scientist, Go to Market/Commercial EU5, US and Japan, UCB</p>
+              <p>Data scientist, Drug Development, Commercial, Medical affairs, UCB</p>
             </div>
           
           
             <div class="table-cell">
-              <p>June 2019‑June 2021</p>
+              <p>2018‑2019</p>
             </div>
           
         </div>
@@ -547,19 +486,37 @@ td {
     
     <ul class="project-details">
       
-        <li>Developed customer segmentation models, identifying key segments for high-potential growth and revenue by integrating multiple data sources to gain a comprehensive understanding of customer interactions and investigate the relationship between customer segments and marketing channel responsiveness.</li>
+        <li>Supported delivery of a custom Key Opinion Leader (KOL) intelligence platform based on a Python-based ETL framework to ingest and harmonize external datasets (e.g., PubMed, ClinicalTrials.gov) into Neo4j, producing custom graph databases for each project.</li>
       
-        <li>Optimized marketing resource allocation based on the model’s insights, tailoring marketing strategies to enhance customer engagement and maximize ROI across diverse channels.</li>
+        <li>For example, in an exercise to optimize the sales workforce for a given region, instead of ranking KOL's based on academic metrics, ingested additional information about prior contact with physicians into Neo4j, allowing commercial team to prioritize known physicians instead of going for an agnostic optimal solution.</li>
       
-        <li>Performed feature engineering using <strong>PySpark</strong> and validated ingested data using data visualization methods and discussions with subject-matter experts.</li>
+        <li>Utilized <strong>py2neo</strong>, neo4j web UI, and Cypher for interactive data manipulation and ools like <strong>NetworkX</strong> and <strong>Cytoscape</strong> for network visualization.</li>
       
-        <li>Adapted data science methodologies to address country and product specificities, delivering tailored solutions for up to ten different use cases across various products and countries.</li>
+    </ul>
+  </div>
+
+  <div class="cv-entry">
+    <h3 class="project-title">
       
-        <li>Developed a Python package with <strong>Cookiecutter</strong> templates that abstract the complexities of the data science workflow, enabling configurable deployments across diverse scenarios such as different countries and disease areas.</li>
+        <a href="https://github.com/roumail/powerplant-coding-challenge" target="_blank">Unit Commitment Solver for Power Grid Optimization via FastAPI</a>
       
-        <li>Enhanced the package to seamlessly wrap over <strong>scikit-learn</strong>, thereby simplifying key data science tasks from preprocessing to model training and tuning.</li>
+    </h3>
+    
+    <ul class="project-details">
       
-        <li>Incorporated <strong>MLflow</strong> into the package for robust artifact management, allowing for the tracking of model versions, data inputs, and predictions.</li>
+        <li>Developed a REST API using <strong>FastAPI</strong> for optimizing energy distribution among powerplants based on load requirements and fuel costs.</li>
+      
+        <li>Implemented multiple algorithms to solve the <strong>unit-commitment problem</strong>, considering factors like fuel cost, powerplant efficiency, and environmental constraints.</li>
+      
+        <li>Utilized <strong>Pydantic</strong> for data validation and schema definition, ensuring data integrity and streamlined request handling.</li>
+      
+        <li>Packaged and containerized the application using <strong>Docker</strong>, with detailed documentation and a Dockerfile for easy deployment and scalability.</li>
+      
+        <li>Employed <strong>pytest</strong>, along with Python best practices such as typing and linting.</li>
+      
+        <li>Managed project dependencies using <strong>Poetry</strong>, facilitating efficient workflow and package management.</li>
+      
+        <li>Deployed the API service using <strong>Uvicorn</strong> and integrated a <strong>Swagger UI</strong> for interactive API documentation and testing</li>
       
     </ul>
   </div>
